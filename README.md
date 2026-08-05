@@ -138,18 +138,7 @@ This project demonstrates several useful software-development transitions:
 4. **From flat labels to hierarchy:** recursive traversal allows a parent category to include all of its descendants.
 5. **From temporary execution to persistence:** records are serialized to a local text file and restored in later sessions.
 
-## Verification
 
-The preserved scripts were syntax-checked with Python 3.13.5. Controlled smoke tests also exercised:
-
-- income/expense balance calculation;
-- adding, viewing, and saving a Version 2 transaction;
-- adding multiple categorized records in Version 3;
-- viewing the category tree;
-- filtering records through the parent `expense` category; and
-- saving the Version 3 ledger.
-
-Details are recorded in [`docs/VERIFICATION.md`](docs/VERIFICATION.md).
 
 ## Known limitations of the original implementations
 
@@ -180,6 +169,3 @@ Without changing the preserved versions, a separate continuation could add:
 
 The programs originated as successive programming exercises. They are included here as evidence of Python fundamentals, file-based persistence, object-oriented modeling, and recursive data traversal. The repository does not claim that the project is a production-ready financial application.
 
-## Privacy
-
-The unchanged source filenames and comments may contain the original student name or identifier. Review [`docs/PUBLICATION_NOTES.md`](docs/PUBLICATION_NOTES.md) before making the repository public.
