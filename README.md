@@ -2,7 +2,6 @@
 
 An iterative command-line finance tracker developed across three Python implementations. The project shows the progression from a single balance calculation to persistent transaction storage and then to an object-oriented ledger with hierarchical categories and filtered record views.
 
-> **Source preservation:** The three Python files in `versions/` are the original submitted implementations. They have not been rewritten, reformatted, corrected, or refactored. See [`ORIGINAL_FILE_MANIFEST.tsv`](ORIGINAL_FILE_MANIFEST.tsv) for SHA-256 verification.
 
 ## Project progression
 
