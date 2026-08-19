@@ -19,12 +19,6 @@ The versions are retained separately because they document genuine development o
 ```text
 python-personal-finance-record-manager/
 ├── README.md
-├── ORIGINAL_FILE_MANIFEST.tsv
-├── .gitignore
-├── docs/
-│   ├── SOURCE_PRESERVATION.md
-│   ├── VERIFICATION.md
-│   └── PUBLICATION_NOTES.md
 └── versions/
     ├── 01-balance-update/
     │   ├── README.md
